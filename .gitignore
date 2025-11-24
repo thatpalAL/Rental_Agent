@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+venv_rental_agent/
+.pytest_cache/
+
+#Docker
+*.log

@@ -1,0 +1,6 @@
+pytest
+beautifulsoup4>=4.12
+requests>=2.28
+SQLAlchemy
+python-dotenv
+tenacity
